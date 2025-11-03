@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  background-image: url('rm373batch13-086.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+h1 {
+  color: skyblue;
+  margin: 20px 0;
+  font-size: 2rem;
+}
+
+.calculator {
+  background: darkslategray;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px gray;
+  width: 320px;
+}
+
+.display {
+  background: beige;
+  color: black;
+  font-size: 2rem;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  text-align: right;
+  min-height: 50px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 20px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.number {
+  background: lightgray;
+  color: black;
+}
+
+.operator {
+  background: orange;
+  color: white;
+}
+
+.action {
+  background: silver;
+  color: white;
+}
+
+.equal {
+  background: green;
+  color: white;
+  grid-column: span 4;
+}
+
+button:hover {
+  background: white;
+  color: black;
+}
